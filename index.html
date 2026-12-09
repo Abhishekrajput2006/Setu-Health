@@ -32,26 +32,39 @@
 </div></div>
 <main>
 
-<section class="hero" id="top"><div class="ring"></div><div class="blob"></div><div class="container hero-grid">
-  <div>
-    <span class="tag" data-anim="down"><i data-i="bolt"></i> AI-Powered Digital Healthcare</span>
-    <h1 data-anim="up" data-delay="80">Healthcare,<br><span class="grad-text">Connected.</span></h1>
-    <p class="lead" data-anim="up" data-delay="160">Setu Health छोटे शहरों और गाँवों के मरीजों को डॉक्टर, अस्पताल, लैब, मेडिकल स्टोर और होम-केयर सेवाओं से जोड़ता है — AI की मदद से, आपके अपने शहर में।</p>
-    <div class="hero-actions" data-anim="up" data-delay="240">
-      <a class="btn btn-primary" href="https://wa.me/918959513433?text=Namaste%2C%20mujhe%20doctor%20appointment%20book%20karna%20hai." target="_blank" rel="noopener">Book Appointment <i data-i="arrow-right" class="go"></i></a>
-      <a class="btn btn-ghost" href="services.html">Explore Services</a>
-    </div>
-    <div class="hero-stats" data-anim="up" data-delay="320">
-      <div><b>6+</b><span>Services</span></div><div><b>24/7</b><span>WhatsApp help</span></div><div><b>AI</b><span>Guided care</span></div>
+<section class="hero hero-full" id="top" aria-label="Setu Health introduction">
+  <div class="hero-slides" aria-hidden="true">
+    <div class="hero-slide is-active" style="background-image:url('assets/img/hero.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('assets/img/consult.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('assets/img/hospital.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('assets/img/homecare.jpg')"></div>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="hero-content container">
+    <div class="hero-copy">
+      <span class="tag"><i data-i="bolt"></i> Care that connects you</span>
+      <h1>Healthcare,<br><span>Closer to Home.</span></h1>
+      <p class="lead">Setu Health छोटे शहरों और गाँवों के परिवारों को डॉक्टर, अस्पताल, लैब, मेडिकल स्टोर और होम-केयर सेवाओं से जोड़ता है — आसान और भरोसेमंद तरीके से।</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/918959513433?text=Namaste%2C%20mujhe%20doctor%20appointment%20book%20karna%20hai." target="_blank" rel="noopener">Book Appointment <i data-i="arrow-right" class="go"></i></a>
+        <a class="btn hero-outline" href="services.html">Explore Services</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>6+</b><span>Services</span></div><div><b>24/7</b><span>WhatsApp help</span></div><div><b>Easy</b><span>Care access</span></div>
+      </div>
     </div>
   </div>
-  <div class="hero-media" data-anim="zoom" data-delay="150"><div data-parallax="0.05">
-    <div class="photo-frame" data-tilt><img src="assets/img/hero.jpg" alt="Doctor consulting a rural couple" fetchpriority="high" style="object-position:55% center"></div>
-    <div class="float-card fc-1"><i data-i="calendar-check"></i><div><b>Appointment booked</b><small>Tomorrow, 10:30 am</small></div></div>
-    <div class="float-card g fc-2"><i data-i="robot"></i><div><b>AI Health Check</b><small>Right doctor, near you</small></div></div>
-    <div class="float-card fc-3"><i data-i="pills"></i><div><b>Medicines nearby</b><small>From a store in your town</small></div></div>
-  </div></div>
-</div></section>
+  <div class="hero-slider-ui" aria-label="Hero image controls">
+    <button class="hero-arrow" type="button" data-hero-prev aria-label="Previous image"><i data-i="chevron-left"></i></button>
+    <div class="hero-dots" role="group" aria-label="Choose hero image">
+      <button class="hero-dot is-active" type="button" data-hero-dot="0" aria-label="Show image 1" aria-current="true"></button>
+      <button class="hero-dot" type="button" data-hero-dot="1" aria-label="Show image 2"></button>
+      <button class="hero-dot" type="button" data-hero-dot="2" aria-label="Show image 3"></button>
+      <button class="hero-dot" type="button" data-hero-dot="3" aria-label="Show image 4"></button>
+    </div>
+    <button class="hero-arrow" type="button" data-hero-next aria-label="Next image"><i data-i="chevron-right"></i></button>
+  </div>
+</section>
 
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span><i data-i="plus"></i>Doctors</span><span><i data-i="plus"></i>Hospitals</span><span><i data-i="plus"></i>Labs</span><span><i data-i="plus"></i>Medical Stores</span><span><i data-i="plus"></i>Home Care</span><span><i data-i="plus"></i>Video Consult</span><span><i data-i="plus"></i>AI Assistant</span><span><i data-i="plus"></i>Digital Prescription</span></div></div>
 
